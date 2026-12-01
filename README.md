@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arvo — Landing page
 
 Next.js 15 (App Router) · Tailwind CSS v4 · Motion (framer-motion) · lucide-react.
@@ -59,3 +60,6 @@ Reduced motion is respected globally (MotionConfig + CSS media query).
 - **Timing:** `lib/motion.ts`
 - **Illustrations:** each scene in `illustrations/scenes.tsx` is a few `k.box(...)` calls in
   isometric world units; wrap pieces in `k.group("name", …)` and add a variant in `sceneParts` to animate them.
+=======
+# Arvo
+>>>>>>> b0554b350b1c6fd342254716fc204c653c8735b5
